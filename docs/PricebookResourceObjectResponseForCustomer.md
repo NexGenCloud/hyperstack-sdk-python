@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **actual_price** | **float** |  | [optional] 
-**amount** | **int** |  | [optional] 
+**amount** | **float** |  | [optional] 
 **discounted_rate** | **float** |  | [optional] 
 **name** | **str** |  | [optional] 
 **price** | **float** |  | [optional] 

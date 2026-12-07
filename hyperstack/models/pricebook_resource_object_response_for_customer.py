@@ -27,7 +27,7 @@ class PricebookResourceObjectResponseForCustomer(BaseModel):
     PricebookResourceObjectResponseForCustomer
     """ # noqa: E501
     actual_price: Optional[Union[StrictFloat, StrictInt]] = None
-    amount: Optional[StrictInt] = None
+    amount: Optional[Union[StrictFloat, StrictInt]] = None
     discounted_rate: Optional[Union[StrictFloat, StrictInt]] = None
     name: Optional[StrictStr] = None
     price: Optional[Union[StrictFloat, StrictInt]] = None

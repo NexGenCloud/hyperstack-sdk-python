@@ -36,7 +36,7 @@ class TestPricebookResourceObjectResponseForCustomer(unittest.TestCase):
         if include_optional:
             return PricebookResourceObjectResponseForCustomer(
                 actual_price = 1.337,
-                amount = 56,
+                amount = 1.337,
                 discounted_rate = 1.337,
                 name = '',
                 price = 1.337,

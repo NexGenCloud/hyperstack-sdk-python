@@ -46,7 +46,7 @@ class TestResourceBillingResponseForCustomer(unittest.TestCase):
                         resources = [
                             hyperstack.models.pricebook_resource_object_response_for_customer.PricebookResourceObjectResponseForCustomer(
                                 actual_price = 1.337, 
-                                amount = 56, 
+                                amount = 1.337, 
                                 discounted_rate = 1.337, 
                                 name = '', 
                                 price = 1.337, 
